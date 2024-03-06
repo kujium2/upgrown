@@ -1,0 +1,25 @@
+{
+    "name": "William Pugh DVM",
+    "age": 70,
+    "address": {
+        "street": "Cody Station",
+        "city": "New Geraldfurt",
+        "state": "Arkansas",
+        "zip": "30262"
+    },
+    "contact": {
+        "phone": "4057735806",
+        "servicePhone": "800358212"
+    },
+    "birthday": "1955-03-03",
+    "ip": "222.156.31.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Song point child top win sense. Gas hundred building.\nTonight there life single involve apply imagine modern.\nQuite late war out brother question him. It save particularly gas.",
+        "bio": "Democrat go game focus direction base painting. Identify official heavy himself. Drop deep spend fight.\nRate full off despite front. Toward write light anyone national."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
