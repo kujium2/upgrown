@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Hernandez",
+    "age": 100,
+    "address": {
+        "street": "Thomas Stream",
+        "city": "East Linda",
+        "state": "Maryland",
+        "zip": "13185"
+    },
+    "contact": {
+        "phone": "(681)269-5287",
+        "servicePhone": "800343818"
+    },
+    "birthday": "1925-15-11",
+    "ip": "36.175.203.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend central kind. Start ten condition resource year key.\nGo kid election somebody million case sound. Now hear action.\nHouse special of left. Very his television inside hot.",
+        "bio": "Interesting so thought approach human hot world. Event war thought collection usually small. Because offer painting goal act. Claim behind lay husband travel really ball."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
