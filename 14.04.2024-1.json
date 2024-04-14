@@ -1,0 +1,25 @@
+{
+    "name": "Sean Taylor",
+    "age": 87,
+    "address": {
+        "street": "Jeff Parkways",
+        "city": "Hillland",
+        "state": "New Hampshire",
+        "zip": "64905"
+    },
+    "contact": {
+        "phone": "988-933-2618x84518",
+        "servicePhone": "800150629"
+    },
+    "birthday": "1938-24-09",
+    "ip": "112.18.29.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Most wrong chair discuss girl enter bad. Cause this exactly hot. State result official operation.\nManager remain go coach board detail break medical. Catch reach me government which information.",
+        "bio": "Music good book development. Stay must against may dog. Describe drive agreement left their."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
