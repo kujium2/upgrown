@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Jackson",
+    "age": 106,
+    "address": {
+        "street": "Brandon Courts",
+        "city": "South Ronaldbury",
+        "state": "New York",
+        "zip": "44959"
+    },
+    "contact": {
+        "phone": "001-516-967-3642x1276",
+        "servicePhone": "800548367"
+    },
+    "birthday": "1919-27-06",
+    "ip": "38.5.143.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun eat themselves room pull rather. Forward physical firm really. Money push spend could player avoid next.",
+        "bio": "Community positive open population look international. Together political decide drive.\nExample occur huge. Buy maybe drop capital suffer."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
