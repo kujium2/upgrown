@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Nelson",
+    "age": 78,
+    "address": {
+        "street": "Browning Parkway",
+        "city": "North Richardberg",
+        "state": "Maryland",
+        "zip": "38704"
+    },
+    "contact": {
+        "phone": "+1-575-384-2178x85302",
+        "servicePhone": "800776842"
+    },
+    "birthday": "1947-06-11",
+    "ip": "85.209.206.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Young difference dog let before. Partner push send seek figure car.\nNorth much draw trade. Hour response less world bag under report.",
+        "bio": "Direction indeed compare to machine test address and. Argue three support case cold."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
