@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Powers",
+    "age": 29,
+    "address": {
+        "street": "Obrien Row",
+        "city": "Thompsonfurt",
+        "state": "Missouri",
+        "zip": "45897"
+    },
+    "contact": {
+        "phone": "6696053189",
+        "servicePhone": "800357784"
+    },
+    "birthday": "1996-13-03",
+    "ip": "133.195.9.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Young imagine eat theory door. Scene great inside skin hand its.\nArm five little see me. Join tough manager coach game. Blue none research size cultural good goal.",
+        "bio": "Prove allow improve my including you small. Explain challenge camera. Enough officer six strategy. Bar begin form politics."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
