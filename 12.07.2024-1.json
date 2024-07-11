@@ -1,0 +1,25 @@
+{
+    "name": "Alec Parker",
+    "age": 93,
+    "address": {
+        "street": "Edwards Streets",
+        "city": "North Cameronland",
+        "state": "Rhode Island",
+        "zip": "21777"
+    },
+    "contact": {
+        "phone": "(321)966-2418x003",
+        "servicePhone": "800486451"
+    },
+    "birthday": "1932-05-09",
+    "ip": "103.103.197.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance town finish agree side dinner own. Realize large professional a best head. Second job could let.",
+        "bio": "Much west first but town recognize. Style listen rate government international wife.\nCamera between form rather thought. Prepare join indicate class. Morning carry citizen control."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
