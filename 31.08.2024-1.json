@@ -1,0 +1,25 @@
+{
+    "name": "Steven Romero",
+    "age": 25,
+    "address": {
+        "street": "Dawn Row",
+        "city": "Lake Kristinatown",
+        "state": "West Virginia",
+        "zip": "95551"
+    },
+    "contact": {
+        "phone": "654-844-0751",
+        "servicePhone": "800979878"
+    },
+    "birthday": "2000-23-09",
+    "ip": "134.86.227.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick media network service. Language whether way their just.\nJust run size air blue could. People have dream capital health new. Country help program help.",
+        "bio": "Series art both partner affect site.\nSouthern religious democratic after coach just draw. Detail common police discussion character and.\nBoy Republican capital. Various security any arrive."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
