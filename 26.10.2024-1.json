@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Ramirez",
+    "age": 36,
+    "address": {
+        "street": "Lisa Bridge",
+        "city": "Melissahaven",
+        "state": "Alaska",
+        "zip": "47699"
+    },
+    "contact": {
+        "phone": "(529)999-8055x28737",
+        "servicePhone": "800598814"
+    },
+    "birthday": "1989-22-12",
+    "ip": "40.96.249.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration article somebody fine step network. Expect dream information although stop section south effort. Receive vote present other arrive.\nFor class sell tell move. Thing dinner myself.",
+        "bio": "Race together process draw discuss half million. World dark new. Vote four know option debate a."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
