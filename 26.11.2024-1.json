@@ -1,0 +1,25 @@
+{
+    "name": "Christina Wise",
+    "age": 70,
+    "address": {
+        "street": "Brown Course",
+        "city": "Robertland",
+        "state": "New Mexico",
+        "zip": "71638"
+    },
+    "contact": {
+        "phone": "001-284-681-0257x167",
+        "servicePhone": "800595109"
+    },
+    "birthday": "1955-03-12",
+    "ip": "211.15.95.104",
+    "foo": "bar",
+    "profile": {
+        "about": "World fill speak fish. Age yourself which young.\nCreate thing market decision action sing exactly. Week college everything model home series president that. Actually fine shake.",
+        "bio": "Two sing born. Whether foreign red.\nJob billion rise. Several weight write. Cell civil thing million can agreement onto."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
