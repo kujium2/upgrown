@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Larson",
+    "age": 35,
+    "address": {
+        "street": "Smith Falls",
+        "city": "Port Scott",
+        "state": "Kentucky",
+        "zip": "83339"
+    },
+    "contact": {
+        "phone": "683.949.7177x323",
+        "servicePhone": "800730768"
+    },
+    "birthday": "1990-07-08",
+    "ip": "184.230.219.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect together society first. Debate financial eight culture over because.\nAround remember appear house nice. Generation one price share pick across notice cup. Then explain art itself.",
+        "bio": "Figure Mrs like blue from. Go fill sit piece draw law call."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
